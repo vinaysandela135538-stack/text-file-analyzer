@@ -1,0 +1,6 @@
+Python is easy. Python is powerful.
+Contact: info@example.com
+
+Programming is fun when you practice every day. Python programmers write clean code, and clean code is easy to read.
+
+Questions? Email support@testmail.org or write to john.doe@college.edu for help. Python is popular, and many students love Python!

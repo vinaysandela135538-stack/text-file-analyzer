@@ -1,0 +1,52 @@
+TEXT FILE ANALYZER REPORT
+Generated: 2026-12-06 05:49:44
+File: sample.txt
+
+Statistics
+  Lines      : 6
+  Words      : 42
+  Characters : 312
+
+Unique words: and, clean, code, contact, day, easy, email, every, for, fun, help, is, love, many, or, popular, powerful, practice, programmers, programming, python, questions, read, students, to, when, write, you
+
+Word frequency
+  and: 2
+  clean: 2
+  code: 2
+  contact: 1
+  day: 1
+  easy: 2
+  email: 1
+  every: 1
+  for: 1
+  fun: 1
+  help: 1
+  is: 5
+  love: 1
+  many: 1
+  or: 1
+  popular: 1
+  powerful: 1
+  practice: 1
+  programmers: 1
+  programming: 1
+  python: 5
+  questions: 1
+  read: 1
+  students: 1
+  to: 2
+  when: 1
+  write: 2
+  you: 1
+
+Top 5 words
+  is: 5
+  python: 5
+  and: 2
+  clean: 2
+  code: 2
+
+Email IDs
+  info@example.com
+  support@testmail.org
+  john.doe@college.edu
